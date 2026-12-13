@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="icon.png" alt="BenderVisuals icon" width="128">
+</p>
+
+<p align="center">
   <b>Shaders, custom UI and biome atmospheres for Minecraft Bedrock Vibrant Visuals.</b><br>
   Made by <b>Jhames Martin (BenderPlayz13)</b>
 </p>
@@ -14,6 +18,13 @@
 </p>
 
 ---
+
+## 🎬 Trailer
+
+<p align="center">
+  <a href="trailer.mp4"><img src="trailer-thumbnail.jpg" alt="Watch the BenderVisuals trailer" width="100%"></a>
+  <br><sub>Tap the image to watch the trailer</sub>
+</p>
 
 ## 📸 Screenshots
 
