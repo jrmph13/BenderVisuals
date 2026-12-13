@@ -19,10 +19,10 @@
 
 | | |
 |:-:|:-:|
-| <img src="screenshot-golden-hour.jpg" width="100%"><br>**Golden Hour** | <img src="screenshot-biomes.jpg" width="100%"><br>**Biome Atmospheres** |
-| <img src="screenshot-water.jpg" width="100%"><br>**Crystal Water** | <img src="screenshot-rain.jpg" width="100%"><br>**Living Weather** |
-| <img src="screenshot-ores.jpg" width="100%"><br>**Glowing Ores** | <img src="screenshot-night.jpg" width="100%"><br>**Moonlit Nights** |
-| <img src="screenshot-badlands.jpg" width="100%"><br>**Desert & Badlands** | <img src="screenshot-main-menu.jpg" width="100%"><br>**Custom UI** |
+| <img src="golden-hour.jpg" width="100%"><br>**Golden Hour** | <img src="biomes.jpg" width="100%"><br>**Biome Atmospheres** |
+| <img src="water.jpg" width="100%"><br>**Crystal Water** | <img src="rain.jpg" width="100%"><br>**Living Weather** |
+| <img src="ores.jpg" width="100%"><br>**Glowing Ores** | <img src="night.jpg" width="100%"><br>**Moonlit Nights** |
+| <img src="badlands.jpg" width="100%"><br>**Desert & Badlands** | <img src="main-menu.jpg" width="100%"><br>**Custom UI** |
 
 ## ✨ Features
 
